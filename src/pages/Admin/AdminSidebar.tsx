@@ -40,7 +40,6 @@ const ADMIN_NAV_ITEMS = [
       { label: 'Supporters', href: '/admin/supporters' },
       { label: 'Organisations', href: '/admin/organisations' },
       { label: 'Welcome email', href: '/admin/settings/welcome-email' },
-      { label: 'Grow', href: '/admin/settings/share' },
     ],
   },
   {
@@ -77,6 +76,7 @@ const ADMIN_NAV_ITEMS = [
       { label: 'Badges', href: '/admin/badges' },
       { label: 'Colour theme', href: '/admin/settings/theme' },
       { label: 'Impact', href: '/admin/settings/impact' },
+      { label: 'Grow', href: '/admin/settings/grow' },
     ],
   },
 ];
