@@ -46,6 +46,7 @@ export const ThankYouLoginForm = () => {
   return (
     <ThankYouLayout>
       <Card
+        data-cy="supporter-login-form"
         sx={{
           bg: 'white',
           border: '2px solid',
@@ -95,6 +96,7 @@ export const ThankYouLoginForm = () => {
                     Password
                   </Text>
                   <Input
+                    data-cy="supporter-login-password"
                     type={showPassword ? 'text' : 'password'}
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
@@ -128,6 +130,7 @@ export const ThankYouLoginForm = () => {
               {error && <Text sx={{ color: 'red', fontSize: 1 }}>{error}</Text>}
 
               <Button
+                data-cy="supporter-login-submit"
                 type="submit"
                 variant="primary"
                 disabled={isSubmitting || !password}
